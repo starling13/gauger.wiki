@@ -6,11 +6,11 @@ In this example the simple round gauge will be made. It has a linear scale from 
 
 ### Empty gauge
 
-**Result**
+#### Result
 
 <img width="256" height="256" alt="01_01" src="https://github.com/user-attachments/assets/3e373003-edca-47f5-b356-feb4fc5afeff" />
 
-**python**
+#### python
 
 ``` python3
 import gauge.exporter
@@ -22,7 +22,7 @@ exporter = gauge.exporter.Object()
 exporter.export(gauge1, "/tmp/gauge1.svg")
 ```
 
-**yaml**
+#### yaml
 
 ``` yaml
 gauge: null
@@ -30,11 +30,24 @@ gauge: null
 
 ### Add scale
 
-**Result**
+#### Result
 
 <img width="256" height="256" alt="01_02" src="https://github.com/user-attachments/assets/0c51eede-9980-4546-8223-aeeb318b848c" />
 
-**python**
+#### python
+
+Import **gauge.scale** module, instantiate scale object and add it to gauge object:
+
+``` python3
+import gauge.scale
+...
+scale1 = gauge.scale.Object()
+gauge1.add_scale(scale1)
+...
+```
+
+<details>
+  <summary>Full code</summary>
 
 ``` python3
 import gauge.exporter
@@ -50,6 +63,8 @@ exporter = gauge.exporter.Object()
 exporter.export(gauge1, "/tmp/gauge1.svg")
 ```
 
+</details>
+
 **yaml**
 ``` yaml
 gauge:
@@ -57,5 +72,46 @@ gauge:
     scale1: null
 ```
 
+### Customizing the scale
 
+#### Result
+
+#### python
+
+Add lines, setting the range of the scale and major (numbered ticks count).
+In the range of [0; 10] there will be 9 major ticks.
+
+``` python3
+...
+scale1.range = (0.0, 10.0)
+scale1.maj_ticks.count = 9
+...
+```
+
+<details>
+  <summary>Full code</summary>
+
+``` python3
+import gauge.exporter
+import gauge.round_gauge
+import gauge.scale
+
+gauge1 = gauge.round_gauge.Object()
+
+scale1 = gauge.scale.Object()
+scale1.range = (0.0, 10.0)
+scale1.maj_ticks.count = 9
+gauge1.add_scale(scale1)
+
+exporter = gauge.exporter.Object()
+exporter.export(gauge1, "/tmp/gauge1.svg")
+```
+
+</details>
+
+#### yaml
+
+``` yaml
+
+```
 

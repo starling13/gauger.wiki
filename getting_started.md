@@ -65,7 +65,8 @@ exporter.export(gauge1, "/tmp/gauge1.svg")
 
 </details>
 
-**yaml**
+#### yaml
+
 ``` yaml
 gauge:
   scales:

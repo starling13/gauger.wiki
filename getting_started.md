@@ -77,6 +77,8 @@ gauge:
 
 #### Result
 
+<img width="256" height="256" alt="01_03" src="https://github.com/user-attachments/assets/c6468bf9-2c9d-4407-89d4-b4645991e527" />
+
 #### python
 
 Add lines, setting the range of the scale and major (numbered ticks count).

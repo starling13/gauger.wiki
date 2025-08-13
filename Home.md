@@ -1,3 +1,4 @@
 # Wiki of the gauge_maker project
 
-[Getting started](getting_started)
+* [Examples](examples)
+* [Getting started](getting_started)

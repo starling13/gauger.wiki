@@ -83,6 +83,8 @@ gauge:
 
 ### Customizing the scale
 
+The very basic scale parameters are the range (distance from start to end of a scale in specific units) and number of major scale ticks, by default having number labels.
+
 #### Result
 
 <img width="256" height="256" alt="01_03" src="https://github.com/user-attachments/assets/c6468bf9-2c9d-4407-89d4-b4645991e527" />

@@ -6,11 +6,17 @@ In this example the simple round gauge will be made. It has a linear scale from 
 
 ### Empty gauge
 
+Without any configuration parameters we'll see an empty round gauge.
+
 #### Result
 
 <img width="256" height="256" alt="01_01" src="https://github.com/user-attachments/assets/3e373003-edca-47f5-b356-feb4fc5afeff" />
 
 #### python
+
+Usage of this library comes down to instantiating the **gauge.round_gauge.Object** and **gauge.exporter.Object** classes,
+configure gauge object and export it into file.
+It has a sense if you should generate gauge in runtime, as part of another library or application. Otherwise use yaml description and exdporting script to generate gauge image.
 
 ``` python3
 import gauge.exporter

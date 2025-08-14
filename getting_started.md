@@ -81,7 +81,7 @@ gauge:
     scale1: null
 ```
 
-### Customizing the scale
+### Customizing basic scale parameters
 
 The very basic scale parameters are the range (distance from start to end of a scale in specific units) and number of major scale ticks, by default having number labels.
 

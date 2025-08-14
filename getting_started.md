@@ -36,6 +36,8 @@ gauge: null
 
 ### Add scale
 
+To see any fancy dashes and numbers you should add the scales to your gauge.
+
 #### Result
 
 <img width="256" height="256" alt="01_02" src="https://github.com/user-attachments/assets/0c51eede-9980-4546-8223-aeeb318b848c" />

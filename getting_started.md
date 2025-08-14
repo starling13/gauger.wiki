@@ -103,7 +103,7 @@ gauge1 = gauge.round_gauge.Object()
 
 scale1 = gauge.scale.Object()
 scale1.range = (0.0, 10.0)
-scale1.maj_ticks.count = 9
+scale1.maj_ticks.count = 10
 gauge1.add_scale(scale1)
 
 exporter = gauge.exporter.Object()
@@ -115,6 +115,11 @@ exporter.export(gauge1, "/tmp/gauge1.svg")
 #### yaml
 
 ``` yaml
-
+gauge:
+  scales:
+    scale1:
+      rangle: [0.0, 10.0]
+      maj_ticks:
+        count: 10
 ```
 

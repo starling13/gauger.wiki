@@ -96,7 +96,7 @@ Instantiate the Ticks object for minor ticks. The ticks count means number of th
 ``` python3
 ...
 scale1.set_range(0.0, 10.0)
-scale1.maj_ticks.count = 9
+scale1.maj_ticks.count = 10
 ...
 ```
 

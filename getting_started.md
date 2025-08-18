@@ -1,6 +1,6 @@
 # Getting started
 
-## Making simple gauge
+## Making simplest gauge
 
 In this example the simple round gauge will be made. It has a linear scale from 0 to 10 units.
 
@@ -187,4 +187,67 @@ gauge:
       min_ticks:
         ticks1:
           count: 1
+```
+
+# Making simple analog clock
+
+What we intended to do is:
+
+[<img width="256" height="256" alt="clock" src="https://github.com/user-attachments/assets/86109dcc-231b-4b2a-a551-257ec52d587e" />](https://github.com/user-attachments/assets/cc775725-a296-4b66-97cc-f66fd7e59cea)
+
+## Basic options
+
+Let's start with all the known features of the gauge_maker to form a classic 12-hour analog clock scale.
+
+### Result
+
+<img width="256" height="256" alt="02_01" src="https://github.com/user-attachments/assets/58dfd00f-dd57-4a68-a135-0f8125ff26c5" />
+
+Not exactly what we have to do...
+
+### Python
+
+``` python3
+import gauge.exporter
+import gauge.round_gauge
+import gauge.scale
+
+# Main object for gauge
+o = gauge.round_gauge.Object()
+
+# First and the only scale of the classic clock
+s = gauge.scale.Object()
+# Add scale object to gauge before any other actions
+# because it changes some properties of the scale
+o.add_scale(scale_object=s)
+# Setting the range of the clock [1; 12] hours, real numbers used.
+s.set_range(min_val=0.0, max_val=12.0)
+# Major tick and digit label on every hour
+s.maj_ticks.count = 12
+
+# Minor ticks object
+mt = gauge.Ticks()
+# First of all add it to the scale
+s.add_minor_ticks(ticks=mt)
+# 4 ticks between hours on every minute
+mt.count = 4
+
+# SVG-exporter object
+e = gauge.exporter.Object()
+# Export the shining new gauge to file
+e.export(obj=o, file_path="/tmp/clock.svg")
+```
+
+### Yaml
+
+```
+gauge:
+  scales:
+    scale1:
+      range: [0.0, 12.0]
+      maj_ticks:
+        count: 12
+      min_ticks:
+        ticks1:
+          count: 4
 ```

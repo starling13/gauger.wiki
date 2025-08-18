@@ -240,7 +240,7 @@ e.export(obj=o, file_path="/tmp/clock.svg")
 
 ### Yaml
 
-```
+``` yaml
 gauge:
   scales:
     scale1:

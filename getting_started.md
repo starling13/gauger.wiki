@@ -323,5 +323,24 @@ gauge:
       min_ticks:
         ticks1:
           count: 4
-          length: 0.5
+          length: 0.05
+```
+
+## Setting span and rotation of the scale
+
+The **scale** object has a 'span' property, defining the angle of the circle which scale spans.
+
+### Result
+
+<img width="256" height="256" alt="02_03" src="https://github.com/user-attachments/assets/5c04f3b8-d84e-4ef1-aea4-b21bf83d428c" />
+
+### Python
+
+``` python3
+...
+import math
+...
+s.rotation = math.pi / 2.0
+s.span = math.pi * 2.0
+...
 ```

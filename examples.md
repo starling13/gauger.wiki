@@ -9,5 +9,5 @@
 ## Manometers with 2 scales of different units (atmospheres and PSI)
 [<img width="256" height="256" alt="manometer" src="https://github.com/user-attachments/assets/97d3ceb8-8ceb-456f-b375-e6d59f725081" />](https://github.com/user-attachments/assets/c8cd9861-ab84-4e1a-9750-06c6ae06779f)
 
-## Circular logarithmic slide rule with C and D scales and many additional scales, spanning areas of the circle
+## Circular logarithmic slide rule with C, D, A, K scales and many additional scales, spanning areas of the circle
 [<img width="256" height="256" alt="ruler_thumb" src="https://github.com/user-attachments/assets/eb2c1e11-f0aa-4bc9-87e4-3282c7f33fef" />](https://github.com/user-attachments/assets/ac2d03fb-aea5-4ed1-965d-38bb8c8bed8e)

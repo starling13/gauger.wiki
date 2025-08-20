@@ -329,6 +329,7 @@ gauge:
 ## Setting span and rotation of the scale
 
 The **scale** object has a 'span' property, defining the angle of the circle which scale spans.
+For now, these values are real numbers. Python library uses radians to measure the angles, yaml format uses degrees as the computations between degrees and radians are impossible in yaml and trivial in python.
 
 ### Result
 
@@ -344,7 +345,6 @@ s.rotation = math.pi / 2.0
 s.span = math.pi * 2.0
 ...
 ```
-
 
 <details>
   <summary>Full code</summary>

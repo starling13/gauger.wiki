@@ -344,3 +344,66 @@ s.rotation = math.pi / 2.0
 s.span = math.pi * 2.0
 ...
 ```
+
+
+<details>
+  <summary>Full code</summary>
+
+``` python3
+import gauge.exporter
+import gauge.round_gauge
+import gauge.scale
+
+# Main object for gauge
+o = gauge.round_gauge.Object()
+
+# First and the only scale of the classic clock
+s = gauge.scale.Object()
+# Add scale object to gauge before any other actions
+# because it changes some properties of the scale
+o.add_scale(scale_object=s)
+# Rotate 90 deg CCW to orient 12 hour tick up
+s.rotation = -math.pi / 2.0
+# Scale span is 360 deg - full circle
+s.span = math.pi * 2.0
+# Setting the range of the clock [1; 12] hours, real numbers used.
+s.set_range(min_val=0.0, max_val=12.0)
+# Major tick and digit label on every hour
+s.maj_ticks.count = 12
+# Major ticks length is ~ 0.1 of the gauge radius
+s.maj_ticks.length = 0.1
+
+# Minor ticks object
+mt = gauge.Ticks()
+# First of all add it to the scale
+s.add_minor_ticks(ticks=mt)
+# 4 ticks between hours on every minute
+mt.count = 4
+# Minor ticks are shorter then major
+mt.length = 0.05
+
+# SVG-exporter object
+e = gauge.exporter.Object()
+# Export the shining new gauge to file
+e.export(obj=o, file_path="/tmp/clock.svg")
+```
+
+</details>
+
+### YAML
+
+``` yaml
+gauge:
+  scales:
+    scale1:
+      range: [0.0, 12.0]
+      rotation: -90.0
+      span: 360.0
+      maj_ticks:
+        count: 12
+        length: 0.1
+      min_ticks:
+        ticks1:
+          count: 4
+          length: 0.05
+```

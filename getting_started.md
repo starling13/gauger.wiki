@@ -2,11 +2,11 @@
 
 ## Making simplest gauge
 
-In this example the simple round gauge will be made. It has a linear scale from 0 to 10 units.
+In this example, we'll create a basic round gauge with a linear scale ranging from 0 to 10 units.
 
 ### Empty gauge
 
-Without any configuration parameters we'll see an empty round gauge.
+With no configuration, the gauge appears as an empty round dial.
 
 #### Result
 
@@ -14,9 +14,8 @@ Without any configuration parameters we'll see an empty round gauge.
 
 #### python
 
-Usage of this library comes down to instantiating the **gauge.round_gauge.Object** and **gauge.exporter.Object** classes,
-configure gauge object and export it into file.
-It has a sense if you should generate gauge in runtime, as part of another library or application. Otherwise use yaml description and exdporting script to generate gauge image.
+Using the library involves instantiating the gauge.round_gauge.Object and gauge.exporter.Object classes, configuring the gauge, and exporting it to a file.
+This approach is meaningful when generating gauges dynamically at runtime — such as within another application or library. For static designs, consider using a YAML description with the built-in export script.
 
 ``` python3
 import gauge.exporter
@@ -34,9 +33,9 @@ exporter.export(gauge1, "/tmp/gauge1.svg")
 gauge: null
 ```
 
-### Add scale
+### Adding a Scale 
 
-To see any fancy dashes and numbers you should add the scales to your gauge.
+To display any fancy tick marks and numerical labels, you need to add a scale to your gauge. 
 
 #### Result
 
@@ -81,9 +80,9 @@ gauge:
     scale1: null
 ```
 
-### Customizing basic scale parameters
+### Customizing Basic Scale Parameters 
 
-The very basic scale parameters are the range (distance from start to end of a scale in specific units) and number of major scale ticks, by default having number labels.
+Key scale properties include the value range (from minimum to maximum) and the number of major ticks, which are typically labeled with numbers.
 
 #### Result
 
@@ -132,7 +131,9 @@ gauge:
         count: 10
 ```
 
-### Add minor ticks
+### Adding Minor Ticks 
+
+Minor ticks appear between major ticks and help improve readability. 
 
 #### Result
 
@@ -141,6 +142,7 @@ gauge:
 
 #### python
 
+Create a Ticks object for minor ticks. The 'count' property specifies how many minor ticks appear between two adjacent major ticks.
 
 ``` python3
 ...
@@ -190,14 +192,14 @@ gauge:
 ```
 
 # Making simple analog clock
-
-What we intended to do is:
+ 
+Our goal is to design a classic 12-hour analog clock face:
 
 [<img width="256" height="256" alt="clock" src="https://github.com/user-attachments/assets/86109dcc-231b-4b2a-a551-257ec52d587e" />](https://github.com/user-attachments/assets/cc775725-a296-4b66-97cc-f66fd7e59cea)
 
-## Basic options
+## Basic Configuration 
 
-Let's start with all the known features of the gauge_maker to form a classic 12-hour analog clock scale.
+We'll use the features we've already learned to build the draft clock's scale. 
 
 ### Result
 
@@ -252,9 +254,9 @@ gauge:
           count: 4
 ```
 
-## Setting ticks length, 
+## Adjusting Tick Lengths 
 
-Tick object has a property "length". All sizes uses coordinate system, where gauge image area has coordinates [-1; 1].
+The Ticks object has a length property. All dimensions use a normalized coordinate system where the gauge's drawing area sizes span from -1 to 1. 
 
 ### Result
 
@@ -326,10 +328,14 @@ gauge:
           length: 0.05
 ```
 
-## Setting span and rotation of the scale
+## Setting Scale Span and Rotation 
 
-The **scale** object has a 'span' property, defining the angle of the circle which scale spans and a 'rotation' property, which defines how much the whole scale will be rotated in the CW direction.
-For now, these values are real numbers. Python library uses radians to measure the angles, yaml format uses degrees as the computations between degrees and radians are impossible in yaml and trivial in python.
+The scale object has two important properties: 
+
+* span: the angular width of the scale (in radians for Python, degrees for YAML).
+* rotation: the clockwise rotation of the entire scale.
+
+> Note: The Python API uses radians; the YAML format uses degrees for convenience, since angle arithmetic isn't supported in YAML.
 
 ### Result
 

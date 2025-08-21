@@ -398,6 +398,18 @@ e.export(obj=o, file_path="/tmp/clock.svg")
 
 ### YAML
 
+```yaml
+gauge:
+  scales:
+    scale1:
+      rotation: -90.0
+      span: 360.0
+...
+```
+
+<details>
+  <summary>Full code</summary>
+
 ``` yaml
 gauge:
   scales:
@@ -413,6 +425,8 @@ gauge:
           count: 4
           length: 0.05
 ```
+
+</details>
 
 ## Setting scale radius and ticks labels range
 
@@ -489,6 +503,20 @@ e.export(obj=o, file_path="/tmp/clock.svg")
 gauge:
   scales:
     scale1:
+      radius: 0.9
+...
+      maj_ticks:
+        label_range: [1.0, 12.0]
+...
+```
+
+<details>
+  <summary>Full code</summary>
+
+``` yaml
+gauge:
+  scales:
+    scale1:
       range: [0.0, 12.0]
       rotation: -90.0
       span: 360.0
@@ -502,3 +530,5 @@ gauge:
           count: 4
           length: 0.05
 ```
+
+</details>

@@ -535,6 +535,12 @@ gauge:
 
 ## Setting labels and font parameters
 
+### Result
+
+<img width="256" height="256" alt="clock_thumb" src="https://github.com/user-attachments/assets/717a5569-c03e-47c3-a1ba-b82f6e3cab85" />
+
+### Python
+
 ``` python3
 ...
 # Set precision of the hour digit labels: minimum 1 symbol, not longer then 2

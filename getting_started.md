@@ -552,6 +552,9 @@ s.label.font.face = gauge.FontFace.SERIF
 ...
 ```
 
+<details>
+  <summary>Full code</summary>
+
 ``` python3
 import gauge.exporter
 import gauge.round_gauge
@@ -606,3 +609,5 @@ e = gauge.exporter.Object()
 # Export the shining new gauge to file
 e.export(obj=o, file_path="/tmp/clock.svg")
 ```
+
+</details>

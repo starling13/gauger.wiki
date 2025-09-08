@@ -617,3 +617,55 @@ e.export(obj=o, file_path="/tmp/clock.svg")
 ```
 
 </details>
+
+### yaml
+
+``` yaml
+gauge:
+  scales:
+    scale1:
+      maj_ticks:
+        label_prec: [1, 2]
+        label_font:
+          face: sans
+          size: 0.15
+...
+      label:
+        text: "Toy clock"
+        position: [-0.25, -0.5]
+        font:
+          face: serif
+...
+```
+
+<details>
+  <summary>Full code</summary>
+
+``` yaml
+gauge:
+  scales:
+    scale1:
+      range: [0.0, 12.0]
+      rotation: -90.0
+      span: 360.0
+      radius: 0.9
+      maj_ticks:
+        count: 12
+        length: 0.1
+        label_range: [1.0, 12.0]
+        label_prec: [1, 2]
+        label_font:
+          face: sans
+          size: 0.15
+      min_ticks:
+        ticks1:
+          count: 4
+          length: 0.05
+      label:
+        text: "Toy clock"
+        position: [-0.25, -0.5]
+        font:
+          face: serif
+```
+
+</details>

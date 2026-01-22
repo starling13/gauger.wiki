@@ -191,23 +191,23 @@ gauge:
           count: 1
 ```
 
-# Making simple analog clock
+## Making simple analog clock
  
 Our goal is to design a classic 12-hour analog clock face:
 
 [<img width="256" height="256" alt="clock" src="https://github.com/user-attachments/assets/86109dcc-231b-4b2a-a551-257ec52d587e" />](https://github.com/user-attachments/assets/cc775725-a296-4b66-97cc-f66fd7e59cea)
 
-## Basic Configuration 
+### Basic Configuration 
 
 We'll use the features we've already learned to build the draft clock's scale. 
 
-### Result
+#### Result
 
 <img width="256" height="256" alt="02_01" src="https://github.com/user-attachments/assets/58dfd00f-dd57-4a68-a135-0f8125ff26c5" />
 
 Not exactly what we have to do...
 
-### Python
+#### Python
 
 ``` python3
 import gauge.exporter
@@ -240,7 +240,7 @@ e = gauge.exporter.Object()
 e.export(obj=o, file_path="/tmp/clock.svg")
 ```
 
-### Yaml
+#### Yaml
 
 ``` yaml
 gauge:
@@ -254,15 +254,15 @@ gauge:
           count: 4
 ```
 
-## Adjusting Tick Lengths 
+### Adjusting Tick Lengths 
 
 The Ticks object has a length property. All dimensions use a normalized coordinate system where the gauge's drawing area sizes span from -1 to 1. 
 
-### Result
+#### Result
 
 <img width="256" height="256" alt="02_02" src="https://github.com/user-attachments/assets/d70ba60a-2ae5-48c7-9ffb-fbbbe644ae71" />
 
-### Python
+#### Python
 
 ``` python3
 ...
@@ -312,7 +312,7 @@ e.export(obj=o, file_path="/tmp/clock.svg")
 
 </details>
 
-### YAML
+#### YAML
 
 ``` yaml
 gauge:
@@ -328,7 +328,7 @@ gauge:
           length: 0.05
 ```
 
-## Setting Scale Span and Rotation 
+### Setting Scale Span and Rotation 
 
 The scale object has two important properties: 
 
@@ -337,11 +337,11 @@ The scale object has two important properties:
 
 > Note: The Python API uses radians; the YAML format uses degrees for convenience, since angle arithmetic isn't supported in YAML.
 
-### Result
+#### Result
 
 <img width="256" height="256" alt="02_03" src="https://github.com/user-attachments/assets/5c04f3b8-d84e-4ef1-aea4-b21bf83d428c" />
 
-### Python
+#### Python
 
 ``` python3
 ...
@@ -396,7 +396,7 @@ e.export(obj=o, file_path="/tmp/clock.svg")
 
 </details>
 
-### YAML
+#### YAML
 
 ```yaml
 gauge:
@@ -428,16 +428,16 @@ gauge:
 
 </details>
 
-## Setting scale radius and ticks labels range
+### Setting scale radius and ticks labels range
 
 In the above image there is an issue, that '0' mark overlaps with '12'.
 Scale object also has properties controlling the radius of the whole scale and range of the values, which major tick labels span.
 
-### Result
+#### Result
 
 <img width="256" height="256" alt="02_04" src="https://github.com/user-attachments/assets/cb1e9b5c-0c8c-4846-8a37-c8f90f7f371e" />
 
-### Python
+#### Python
 
 ``` python3
 ...
@@ -497,7 +497,7 @@ e.export(obj=o, file_path="/tmp/clock.svg")
 
 </details>
 
-### YAML
+#### YAML
 
 ``` yaml
 gauge:
@@ -533,13 +533,13 @@ gauge:
 
 </details>
 
-## Setting labels and font parameters
+### Setting labels and font parameters
 
-### Result
+#### Result
 
 <img width="256" height="256" alt="clock_thumb" src="https://github.com/user-attachments/assets/717a5569-c03e-47c3-a1ba-b82f6e3cab85" />
 
-### Python
+#### Python
 
 ``` python3
 ...
@@ -618,7 +618,7 @@ e.export(obj=o, file_path="/tmp/clock.svg")
 
 </details>
 
-### yaml
+#### yaml
 
 ``` yaml
 gauge:

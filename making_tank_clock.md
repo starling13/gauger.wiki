@@ -70,6 +70,8 @@ Now we'll set the radius of the labels virtual circle (setting the distanse from
 
 ### Result
 
+<img width="256" height="256" alt="03_02" src="https://github.com/user-attachments/assets/abb521e2-fa23-4fbc-b675-4df63ed232b9" />
+
 ### Python
 
 ``` python3

@@ -1,0 +1,55 @@
+# Making more complex analog clock
+
+In this example more fancy analog clock with 24-hour scale and additional small seconds scale will be made.
+
+[<img width="256" height="256" alt="complex_clock" src="https://github.com/user-attachments/assets/bcd5b4bd-35b7-490b-b73a-a1ab71507b38" />](https://github.com/user-attachments/assets/d741b71f-00c8-47f5-87ac-828dca01b2ad)
+
+## Basic scale
+
+Using knowledge from [previous example](making_analog_clock) we'll be able to come very close to the desired result:
+
+<img width="256" height="256" alt="03_01" src="https://github.com/user-attachments/assets/f062d6d3-6693-4372-9763-097fb689a506" />
+
+but not as close as it should be...
+
+### python
+
+``` python3
+# Main object for gauge
+o = gauge.round_gauge.Object()
+
+# Main 24-hour scale of the clock
+s = gauge.scale.Object()
+# Add scale object to gauge before any other actions
+# because it changes some properties of the scale
+o.add_scale(scale_object=s)
+# Rotate 90 deg CCW to orient 12 hour tick up
+s.rotation = -math.pi / 2.0
+# Scale has a radius of 0.95 of image half
+s.radius = 0.95
+# Scale span is 360 deg - full circle
+s.span = math.pi * 2.0
+# Setting the range of the clock [1; 24] hours, (real numbers used!).
+s.set_range(min_val=0.0, max_val=24.0)
+# Major tick and digit label on every 2 hours
+s.maj_ticks.count = 12
+# Major ticks length is ~ 0.1 of the gauge radius
+s.maj_ticks.length = 0.1
+# Major ticks span range from 1 to 24, excluding 0 which has 12 mark as scale spans whole 360 deg. circle.
+s.maj_ticks.label_range = (1.0, 24.0)
+# Set precision of the hour digit labels: minimum 1 symbol, not longer then 2
+s.maj_ticks.label_prec = (1, 2)
+# Relative size of the hour labels font
+s.maj_ticks.label_font.size = 0.1
+# Face of the hour labels font
+s.maj_ticks.label_font.face = gauge.FontFace.SANS
+
+# Minor ticks object
+mt = gauge.Ticks()
+# First of all add it to the scale
+s.add_minor_ticks(ticks=mt)
+# 1 ticks between 2 hours for odd hours
+mt.count = 1
+# Minor ticks are shorter then major
+mt.length = 0.06
+```

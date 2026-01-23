@@ -6,7 +6,7 @@ In this example more fancy analog clock with 24-hour scale and additional small 
 
 ## Basic scale
 
-Using knowledge from [previous example](making_analog_clock) we'll be able to come very close to the desired result:
+Using knowledge from [previous example](making_simple_analog_clock) we'll be able to come very close to the desired result:
 
 <img width="256" height="256" alt="03_01" src="https://github.com/user-attachments/assets/f062d6d3-6693-4372-9763-097fb689a506" />
 

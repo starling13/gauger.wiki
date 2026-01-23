@@ -6,7 +6,7 @@ Our goal is to design a classic 12-hour analog clock face:
 
 ## Basic Configuration 
 
-We'll use the features we've already learned to build the draft clock's scale. 
+We'll use the features we've already learned in [previous example](making_simplest_gauge) to build the draft clock's scale. 
 
 ### Result
 

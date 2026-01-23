@@ -10,7 +10,7 @@ With no configuration, the gauge appears as an empty round dial.
 
 #### Result
 
-<img width="256" height="256" alt="01_01" src="https://github.com/user-attachments/assets/3e373003-edca-47f5-b356-feb4fc5afeff" />
+<img width="256" height="256" alt="01_04" src="https://github.com/user-attachments/assets/53eea330-773e-444d-bcb1-9a811ae30b48" />
 
 ## Making simple analog clock
  

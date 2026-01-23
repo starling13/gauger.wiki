@@ -10,7 +10,7 @@ In this example, we'll create a basic round gauge with a linear scale ranging fr
  
 Our goal is to design a classic 12-hour analog clock face:
 
-[<img width="256" height="256" alt="clock" src="https://github.com/user-attachments/assets/86109dcc-231b-4b2a-a551-257ec52d587e" />](https://github.com/user-attachments/assets/cc775725-a296-4b66-97cc-f66fd7e59cea)
+[<img width="256" height="256" alt="clock" src="https://github.com/user-attachments/assets/717a5569-c03e-47c3-a1ba-b82f6e3cab85" />](https://github.com/user-attachments/assets/cc775725-a296-4b66-97cc-f66fd7e59cea)
 
 ## [Making more complex analog clock](making_tank_clock)
 

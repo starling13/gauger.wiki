@@ -2,6 +2,7 @@
 
 In this example more fancy analog clock with 24-hour scale and additional small seconds scale will be made.
 
+## Result
 [<img width="256" height="256" alt="complex_clock" src="https://github.com/user-attachments/assets/bcd5b4bd-35b7-490b-b73a-a1ab71507b38" />](https://github.com/user-attachments/assets/d741b71f-00c8-47f5-87ac-828dca01b2ad)
 
 ## Basic scale

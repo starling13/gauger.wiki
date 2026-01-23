@@ -240,7 +240,7 @@ gauge:
 In the above image there is an issue, that '0' mark overlaps with '12'.
 Scale object also has properties controlling the radius of the whole scale and range of the values, which major tick labels span.
 
-#### Result
+### Result
 
 <img width="256" height="256" alt="02_04" src="https://github.com/user-attachments/assets/cb1e9b5c-0c8c-4846-8a37-c8f90f7f371e" />
 

@@ -44,6 +44,12 @@ s.maj_ticks.label_prec = (1, 2)
 s.maj_ticks.label_font.size = 0.1
 # Face of the hour labels font
 s.maj_ticks.label_font.face = gauge.FontFace.SANS
+# Common label of the scale
+s.label.text = "Tank clock"
+# Common label position
+s.label.position = (-0.3, 0.4)
+# Font face for common label
+s.label.font.face = gauge.FontFace.MONO
 
 # Minor ticks object
 mt = gauge.Ticks()

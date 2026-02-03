@@ -10,11 +10,17 @@ In this example, we'll create a basic round gauge with a linear scale ranging fr
  
 Our goal is to design a classic 12-hour analog clock face:
 
-[<img width="256" height="256" alt="clock" src="https://github.com/user-attachments/assets/717a5569-c03e-47c3-a1ba-b82f6e3cab85" />](https://github.com/user-attachments/assets/cc775725-a296-4b66-97cc-f66fd7e59cea)
+<img width="256" height="256" alt="clock" src="https://github.com/user-attachments/assets/717a5569-c03e-47c3-a1ba-b82f6e3cab85" />
 
 ## [Making more complex analog clock](making_tank_clock)
 
 In this example more fancy analog clock with 24-hour scale and additional small seconds scale will be made.
 
 ### Result
-[<img width="256" height="256" alt="complex_clock" src="https://github.com/user-attachments/assets/bcd5b4bd-35b7-490b-b73a-a1ab71507b38" />](https://github.com/user-attachments/assets/d741b71f-00c8-47f5-87ac-828dca01b2ad)
+<img width="256" height="256" alt="complex_clock" src="https://github.com/user-attachments/assets/bcd5b4bd-35b7-490b-b73a-a1ab71507b38" />
+
+##  [Making manometer with 2 scales indifferent units](making_manometer)
+
+In this tutorial we'll design a manometer with 2 scales of different units (atmospheres and PSI)
+
+<img width="256" height="256" alt="manometer" src="https://github.com/user-attachments/assets/97d3ceb8-8ceb-456f-b375-e6d59f725081" />

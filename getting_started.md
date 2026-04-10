@@ -18,7 +18,7 @@ In this example more fancy analog clock with 24-hour scale and additional small 
 
 <img width="256" height="256" alt="complex_clock" src="https://github.com/user-attachments/assets/bcd5b4bd-35b7-490b-b73a-a1ab71507b38" />
 
-##  [Making manometer with 2 scales indifferent units](making_manometer)
+##  [Making manometer with 2 scales with different units](making_manometer)
 
 In this tutorial we'll design a manometer with 2 scales of different units (atmospheres and PSI)
 

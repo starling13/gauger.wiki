@@ -1,14 +1,13 @@
 # Making more complex analog clock
 
-In this example more fancy analog clock with 24-hour scale and additional small seconds scale will be made.
+In this tutorial, we'll build a sophisticated analog clock featuring a 24-hour display with an integrated seconds sub-dial.
 
 ## Result
 [<img width="256" height="256" alt="complex_clock" src="https://github.com/user-attachments/assets/bcd5b4bd-35b7-490b-b73a-a1ab71507b38" />](https://github.com/user-attachments/assets/d741b71f-00c8-47f5-87ac-828dca01b2ad)
 
 ## Basic scale
 
-Using knowledge from [previous example](making_simple_analog_clock) we'll be able to come very close to the desired result,
-but seems not as close as it should be...
+Building on concepts from the [previous example](making_simple_analog_clock), we can create the foundation for our clock. However, we'll need additional refinements to achieve the desired appearance.
 
 ### Result
 

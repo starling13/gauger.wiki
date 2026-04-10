@@ -7,11 +7,12 @@ In this example more fancy analog clock with 24-hour scale and additional small 
 
 ## Basic scale
 
-Using knowledge from [previous example](making_simple_analog_clock) we'll be able to come very close to the desired result:
+Using knowledge from [previous example](making_simple_analog_clock) we'll be able to come very close to the desired result,
+but seems not as close as it should be...
 
-<img width="256" height="256" alt="03_01" src="https://github.com/user-attachments/assets/f062d6d3-6693-4372-9763-097fb689a506" />
+### Result
 
-but not as close as it should be...
+<img width="256" height="256" alt="03_01" src="https://github.com/user-attachments/assets/44058be0-93f9-4361-b1b3-802aacc25784" />
 
 ### Python
 

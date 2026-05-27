@@ -9,6 +9,8 @@ In this tutorial, we'll build a sophisticated analog clock featuring a 24-hour d
 
 Building on concepts from the [previous example](making_simple_analog_clock), we can create the foundation for our clock. However, we'll need additional refinements to achieve the desired appearance.
 
+It's worth to say, that the scale object can has more than 1 minor ticks objects. In this example one minor ticks object represents minutes marks, where the second one represents the odd hour marks, which has no digit labels and not represented by major ticks object.
+
 ### Result
 
 <img width="256" height="256" alt="03_01" src="https://github.com/user-attachments/assets/44058be0-93f9-4361-b1b3-802aacc25784" />
